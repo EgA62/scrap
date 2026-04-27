@@ -1,0 +1,34 @@
+# Output data directories (scrape results)
+adversario.cl/
+airbnb.com/
+famchile.cl/
+mi.utem.cl/
+sportflex.cl/
+sportflex.cl_*/
+uss.cl/
+utem.cl/
+airbnb_traffic.jsonl
+Untitled
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+*.pyo
+
+# Virtualenv / env
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Misc
+.DS_Store
